@@ -89,15 +89,34 @@ export default function Motion() {
               initial={{ scale: 0.9, y: 20 }}
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.9, y: 20 }}
-              className="w-full max-w-5xl aspect-[16/9] bg-black rounded-2xl overflow-hidden border border-border shadow-2xl relative"
+              className="w-full max-w-5xl bg-black rounded-2xl overflow-hidden border border-border shadow-2xl relative"
               onClick={(e) => e.stopPropagation()}
             >
-              <video 
-                src={selectedVideo} 
-                controls 
-                autoPlay 
-                className="w-full h-full object-contain"
-              />
+              {selectedVideo.endsWith(".gif") ? (
+                <img
+                  src={selectedVideo}
+                  alt="موشن جرافيك"
+                  className="w-full h-auto max-h-[80vh] object-contain"
+                />
+              ) : (
+                <div className="aspect-[16/9]">
+                  {selectedVideo.includes("youtube.com") || selectedVideo.includes("youtu.be") ? (
+                    <iframe
+                      src={selectedVideo}
+                      className="w-full h-full"
+                      allow="autoplay; fullscreen"
+                      allowFullScreen
+                    />
+                  ) : (
+                    <video
+                      src={selectedVideo}
+                      controls
+                      autoPlay
+                      className="w-full h-full object-contain"
+                    />
+                  )}
+                </div>
+              )}
             </motion.div>
           </motion.div>
         )}
