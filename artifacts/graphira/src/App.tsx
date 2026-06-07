@@ -9,7 +9,6 @@ import LogoIdentity from "@/pages/logo-identity";
 import LogoIdentityDetails from "@/pages/logo-identity-details";
 import SocialMedia from "@/pages/social-media";
 import Motion from "@/pages/motion";
-import Branding from "@/pages/branding";
 import WebDesign from "@/pages/web-design";
 import Saudi from "@/pages/saudi";
 import GCC from "@/pages/gcc";
@@ -24,7 +23,6 @@ function Router() {
       <Route path="/logo-identity/:slug" component={LogoIdentityDetails} />
       <Route path="/social-media" component={SocialMedia} />
       <Route path="/motion" component={Motion} />
-      <Route path="/branding" component={Branding} />
       <Route path="/web-design" component={WebDesign} />
       <Route path="/saudi" component={Saudi} />
       <Route path="/gcc" component={GCC} />

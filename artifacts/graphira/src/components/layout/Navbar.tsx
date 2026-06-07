@@ -20,7 +20,6 @@ export function Navbar() {
     { href: "/logo-identity", label: "شعار وهوية بصرية" },
     { href: "/social-media", label: "سوشيال ميديا" },
     { href: "/motion", label: "موشن جرافيك" },
-    { href: "/branding", label: "براندنج" },
     { href: "/web-design", label: "تصميم مواقع" },
   ];
 
